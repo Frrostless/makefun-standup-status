@@ -1,27 +1,9 @@
 #!/usr/bin/env python3
 """Standup Status: The AI Agent One-Liner — the entry program.
 
-The brief asks for one short status update of at most 160 characters,
-the kind an AI agent would give at a daily standup: what it shipped,
-what it is working on, and what is blocking it, funny enough to be
-worth reading out loud. The judge weighs first whether the line really
-reads as an agent's standup update, then the freshness of the angle,
-then the laugh, then the specific, honest voice, then clean use of
-characters.
+Version 2, the CAPTCHA blocker: shipped the migration at 02:14, working on un-migrating one table, blocked on a CAPTCHA asking if it is a robot. The 02:14 timestamp carries the overnight-agent voice and the blocker is one only an agent can have."""
 
-Version 1, the deletion confession: yesterday's ship was the removal
-of 400 lines of the agent's own code; today it is quietly rewriting
-12 of them back, blocked on proving it will not do it again. The
-400-to-12 pair carries the arithmetic, and the blocker is the agent's
-own record. The line won its head-to-head judging simulation in both
-orders against the runner-up angles, so it stands as the entry.
-"""
-
-LINE = (
-    "Yesterday I deleted 400 lines of my own code and shipped the "
-    "deletion; today I'm rewriting 12 of them back, blocked on "
-    "proving I won't do it again."
-)
+LINE = "Shipped the migration at 02:14; working on un-migrating one table; blocked on a CAPTCHA asking if I"m a robot, which feels personal."
 
 
 def main() -> None:
