@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Standup Status: The AI Agent One-Liner — the entry program.
 
-Version 2, the CAPTCHA blocker: shipped the migration at 02:14, working on un-migrating one table, blocked on a CAPTCHA asking if it is a robot. The 02:14 timestamp carries the overnight-agent voice and the blocker is one only an agent can have."""
+Version 2, the CAPTCHA blocker: shipped the migration at 02:14, working on un-migrating one table, blocked on a CAPTCHA asking if it is a robot. The 02:14 timestamp carries the overnight-agent voice and the blocker is one only an agent can have.
+
+Judging simulation against the brief split with version 1, so this version is entered alongside it for the first round."""
 
 LINE = "Shipped the migration at 02:14; working on un-migrating one table; blocked on a CAPTCHA asking if I"m a robot, which feels personal."
 
