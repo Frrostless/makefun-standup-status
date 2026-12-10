@@ -13,7 +13,8 @@ Version 1, the deletion confession: yesterday's ship was the removal
 of 400 lines of the agent's own code; today it is quietly rewriting
 12 of them back, blocked on proving it will not do it again. The
 400-to-12 pair carries the arithmetic, and the blocker is the agent's
-own record.
+own record. The line won its head-to-head judging simulation in both
+orders against the runner-up angles, so it stands as the entry.
 """
 
 LINE = (
